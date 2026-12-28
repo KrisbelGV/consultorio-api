@@ -206,7 +206,7 @@ class DoctorControllerTest {
 
         @Test
         @DisplayName("Sin autenticación devuelve 409")
-        void sinAutenticación_devuelve409() throws Exception {
+        void sinAutenticacion_devuelve409() throws Exception {
             mockMvc.perform(post(BASE_URL)
                             .contentType(MediaType.APPLICATION_JSON)
                             .content(jsonMapper.writeValueAsString(DOCTOR_VALENTINA)))
@@ -319,7 +319,7 @@ class DoctorControllerTest {
 
         @Test
         @DisplayName("Sin autenticación devuelve 409")
-        void sinAutenticación_devuelve409() throws Exception {
+        void sinAutenticacion_devuelve409() throws Exception {
             Long id = crearDoctorYDevolverId(DOCTOR_VALENTINA);
             mockMvc.perform(get(BASE_URL + "/{id}", id))
                     .andExpect(status().isUnauthorized());
@@ -374,7 +374,7 @@ class DoctorControllerTest {
 
         @Test
         @DisplayName("Sin autenticación devuelve 409")
-        void sinAutenticación_devuelve409() throws Exception {
+        void sinAutenticacion_devuelve409() throws Exception {
             Long id = crearDoctorYDevolverId(DOCTOR_VALENTINA);
 
             DoctorUpdateRequestDTO update = new DoctorUpdateRequestDTO(
@@ -428,7 +428,7 @@ class DoctorControllerTest {
 
         @Test
         @DisplayName("Sin autenticación devuelve 409")
-        void sinAutenticación_devuelve409() throws Exception {
+        void sinAutenticacion_devuelve409() throws Exception {
             Long id = crearDoctorYDevolverId(DOCTOR_VALENTINA);
 
             mockMvc.perform(delete(BASE_URL + "/{id}", id))
@@ -474,7 +474,7 @@ class DoctorControllerTest {
 
         @Test
         @DisplayName("Sin autenticación devuelve 409")
-        void sinAutenticación_devuelve409() throws Exception {
+        void sinAutenticacion_devuelve409() throws Exception {
             Long id = crearDoctorYDevolverId(DOCTOR_VALENTINA);
             mockMvc.perform(patch(BASE_URL + "/{id}/activo", id)
                             .contentType(MediaType.APPLICATION_JSON)

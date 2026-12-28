@@ -216,7 +216,7 @@ public class UsuarioControllerTest {
 
         @Test
         @DisplayName("Sin autenticación devuelve 401")
-        void sinAutenticación_devuelve401() throws Exception {
+        void sinAutenticacion_devuelve401() throws Exception {
             crearUsuarioYDevolverId(USUARIO_MARIA);
             mockMvc.perform(get(BASE_URL))
                     .andExpect(status().isUnauthorized());

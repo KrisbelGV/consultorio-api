@@ -60,25 +60,25 @@ INSERT INTO doctor_especialidad (id, doctor_id, especialidad_id)
 SELECT 7, 4, 5 WHERE NOT EXISTS (SELECT 1 FROM doctor_especialidad WHERE id = 7);
 
 INSERT INTO horario (id, doctor_id, dia_semana, hora_inicio, hora_fin)
-SELECT 1, 1, 'LUNES', '08:00:00', '12:00:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 1);
+SELECT 1, 1, 'LUNES', '07:00:00', '11:00:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 1);
 
 INSERT INTO horario (id, doctor_id, dia_semana, hora_inicio, hora_fin)
-SELECT 2, 1, 'MIERCOLES', '14:00:00', '18:00:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 2);
+SELECT 2, 1, 'MIERCOLES', '11:00:00', '15:00:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 2);
 
 INSERT INTO horario (id, doctor_id, dia_semana, hora_inicio, hora_fin)
-SELECT 3, 2, 'MARTES', '09:00:00', '13:00:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 3);
+SELECT 3, 2, 'MARTES', '08:30:00', '12:30:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 3);
 
 INSERT INTO horario (id, doctor_id, dia_semana, hora_inicio, hora_fin)
-SELECT 4, 2, 'JUEVES', '15:00:00', '19:00:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 4);
+SELECT 4, 2, 'JUEVES', '12:00:00', '15:00:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 4);
 
 INSERT INTO horario (id, doctor_id, dia_semana, hora_inicio, hora_fin)
-SELECT 5, 3, 'LUNES', '14:00:00', '18:00:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 5);
+SELECT 5, 3, 'LUNES', '10:30:00', '14:30:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 5);
 
 INSERT INTO horario (id, doctor_id, dia_semana, hora_inicio, hora_fin)
-SELECT 6, 3, 'VIERNES', '08:00:00', '12:00:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 6);
+SELECT 6, 3, 'VIERNES', '07:30:00', '11:30:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 6);
 
 INSERT INTO horario (id, doctor_id, dia_semana, hora_inicio, hora_fin)
-SELECT 7, 4, 'MARTES', '14:00:00', '18:00:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 7);
+SELECT 7, 4, 'MARTES', '13:00:00', '15:00:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 7);
 
 INSERT INTO horario (id, doctor_id, dia_semana, hora_inicio, hora_fin)
 SELECT 8, 4, 'SABADO', '09:00:00', '13:00:00' WHERE NOT EXISTS (SELECT 1 FROM horario WHERE id = 8);
@@ -107,5 +107,5 @@ SELECT 2, 2, 2, 1, '2027-01-05 10:00:00', 'Consulta dermatológica', 'CANCELADA'
 WHERE NOT EXISTS (SELECT 1 FROM cita WHERE id = 2);
 
 INSERT INTO cita (id, usuario_id, doctor_id, especialidad_id, fecha_hora, motivo, estado)
-SELECT 3, 3, 3, 4, '2027-01-04 15:00:00', 'Chequeo cardiológico', 'PROGRAMADA'
+SELECT 3, 3, 3, 4, '2027-01-04 14:00:00', 'Chequeo cardiológico', 'PROGRAMADA'
 WHERE NOT EXISTS (SELECT 1 FROM cita WHERE id = 3);

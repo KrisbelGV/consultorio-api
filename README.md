@@ -6,7 +6,7 @@ API REST para gestionar doctores, especialidades, horarios, usuarios y citas de 
 
 ## Cómo ejecutar
 
-Requisitos: JDK 27, Maven.
+Requisitos: JDK 21, Maven.
 
 Comando:
 ```bash
@@ -35,7 +35,7 @@ Nota: al arrancar, data.sql carga datos de ejemplo si la base de datos está vac
 
 ## Stack tecnológico
 
-Java 27, Spring Boot 4.1.1, Spring Modulith 2.1.1, Spring Security (HTTP Basic + roles), Spring Data JPA + Hibernate 7, H2 (archivo), SpringDoc OpenAPI 3, Spring Boot Actuator + Micrometer, JUnit 5 + MockMvc.
+Java 21, Spring Boot 4.1.1, Spring Modulith 2.1.1, Spring Security (HTTP Basic + roles), Spring Data JPA + Hibernate 7, H2 (archivo), SpringDoc OpenAPI 3, Spring Boot Actuator + Micrometer, JUnit 5 + MockMvc.
 
 ---
 
@@ -223,7 +223,7 @@ Actuator expone health, info, metrics. /actuator/health es público; /actuator/*
 
 ## Correspondencia con el proyecto original
 
-El proyecto original sugería una API de adopción de mascotas. Esta implementación adapta el mismo dominio a un consultorio médico (Mascota → Doctor/Cita, Tipo de mascota → Especialidad, Adopción → Cita, Disponible → activo/EstadoCita), manteniendo los requisitos y añadiendo extras como validación de inputs, CRUD de Usuario, eventos de dominio y test de arquitectura Modulith. El detalle completo de la correspondencia está en la documentación PDF.
+El proyecto original sugería una API de adopción de mascotas. Esta implementación adapta el mismo dominio a un consultorio médico (Mascota → Doctor/Cita, Tipo de mascota → Especialidad, Adopción → Cita, Disponible → activo/EstadoCita), manteniendo los requisitos y añadiendo extras como validación de inputs, CRUD de Usuario, eventos de dominio y test de arquitectura Modulith. El detalle completo de la correspondencia está en la [documentación PDF](Documentación.pdf).
 
 ---
 
